@@ -1,0 +1,170 @@
+/*****************************************************************************
+*  Metadata Extension cho ZC_GM_BY_CHARACT_REPORT — Fiori UI annotations cho
+*  Grid Report (List Report variant).
+*
+*  CHANGES (26/05/2026):
+*    - Bỏ Lot (vị trí 70) và BatchNumber (vị trí 80) khỏi lineItem.
+*    - Reposition các cột phía sau cho liên tục.
+*****************************************************************************/
+@Metadata.layer: #CORE
+@UI: {
+  headerInfo: {
+    typeName: 'GM by Charact',
+    typeNamePlural: 'GM by Charact',
+    title:          { type: #STANDARD, value: 'Material' },
+    description:    { type: #STANDARD, value: 'MaterialDescription' }
+  },
+  selectionVariant: [{
+    qualifier: 'Default',
+    text: 'Default'
+  }],
+  presentationVariant: [{
+    qualifier: 'Default',
+    sortOrder: [
+      { by: 'Material',        direction: #ASC },
+      { by: 'Plant',           direction: #ASC },
+      { by: 'StorageLocation', direction: #ASC },
+      { by: 'Batch',           direction: #ASC }
+    ]
+  }]
+}
+
+annotate entity ZC_GM_BY_CHARACT_REPORT with
+{
+  // V0.7.13 — Facet định nghĩa ObjectPage layout:
+  //  + 'HeaderInfo'   : COLLECTION hiển thị key fields (Material, Plant, ...)
+  //  + 'DetailItems'  : REFERENCE FACET tới _DetailItems.@UI.lineItem
+  //                     (defined trong DDLX của ZC_GoodsMovementByCharact)
+  //                     → Bảng chi tiết mat.doc với P13n + Export Excel built-in.
+  @UI.facet: [
+    {
+      id:       'GeneralInfo',
+      type:     #IDENTIFICATION_REFERENCE,
+      label:    'Thông tin chung',
+      position: 10
+    },
+    {
+      id:           'DetailItems',
+      type:         #LINEITEM_REFERENCE,
+      label:        'Chi tiết Nhập-Xuất',
+      position:     20,
+      targetElement: '_DetailItems'
+    }
+  ]
+
+  @UI: {
+    lineItem:       [{ position: 10, label: 'Material',       importance: #HIGH }],
+    identification: [{ position: 10, label: 'Material' }],
+    selectionField: [{ position: 10 }]
+  }
+  Material;
+
+  @UI: {
+    lineItem:       [{ position: 20, label: 'Material Description' }],
+    identification: [{ position: 20, label: 'Tên vật tư' }]
+  }
+  MaterialDescription;
+
+  @UI: {
+    lineItem:       [{ position: 30, label: 'Company Code',    importance: #HIGH }],
+    identification: [{ position: 30, label: 'Company Code' }],
+    selectionField: [{ position: 20 }]
+  }
+  CompanyCode;
+
+  @UI: {
+    lineItem:       [{ position: 40, label: 'Plant',            importance: #HIGH }],
+    identification: [{ position: 40, label: 'Plant' }],
+    selectionField: [{ position: 30 }]
+  }
+  Plant;
+
+  @UI: {
+    lineItem:       [{ position: 50, label: 'Storage Location', importance: #MEDIUM }],
+    identification: [{ position: 50, label: 'Storage Location' }],
+    selectionField: [{ position: 40 }]
+  }
+  StorageLocation;
+
+  @UI: {
+    lineItem:       [{ position: 60, label: 'Batch',            importance: #MEDIUM }],
+    identification: [{ position: 60, label: 'Batch' }],
+    selectionField: [{ position: 50 }]
+  }
+  Batch;
+
+  @UI.lineItem: [{ position: 70,  label: 'Opening - Base',  importance: #HIGH }]
+  OpeningStockBase;
+
+  @UI.lineItem: [{ position: 80,  label: 'Receipt - Base',  importance: #HIGH }]
+  TotalReceiptBase;
+
+  @UI.lineItem: [{ position: 90,  label: 'Issue - Base',    importance: #HIGH }]
+  TotalIssueBase;
+
+  @UI.lineItem: [{ position: 100, label: 'Closing - Base',  importance: #HIGH }]
+  ClosingStockBase;
+
+  @UI.lineItem: [{ position: 110, label: 'Base Unit' }]
+  BaseUnit;
+
+  @UI.lineItem: [{ position: 120, label: 'Opening - Alt',   importance: #MEDIUM }]
+  OpeningStockAlt;
+
+  @UI.lineItem: [{ position: 130, label: 'Receipt - Alt',   importance: #MEDIUM }]
+  TotalReceiptAlt;
+
+  @UI.lineItem: [{ position: 140, label: 'Issue - Alt',     importance: #MEDIUM }]
+  TotalIssueAlt;
+
+  @UI.lineItem: [{ position: 150, label: 'Closing - Alt',   importance: #MEDIUM }]
+  ClosingStockAlt;
+
+  @UI.lineItem: [{ position: 160, label: 'Alt Unit' }]
+  AlternativeUnit;
+
+  @UI.lineItem: [{ position: 170, label: 'Charc 01' }]
+  Characteristics01;
+
+  @UI.lineItem: [{ position: 180, label: 'Charc 02' }]
+  Characteristics02;
+
+  @UI.lineItem: [{ position: 190, label: 'Charc 03' }]
+  Characteristics03;
+
+  @UI.lineItem: [{ position: 200, label: 'Charc 04' }]
+  Characteristics04;
+
+  @UI.lineItem: [{ position: 210, label: 'Charc 05' }]
+  Characteristics05;
+
+  @UI.lineItem: [{ position: 220, label: 'Charc 06' }]
+  Characteristics06;
+
+  @UI.lineItem: [{ position: 230, label: 'Charc 07' }]
+  Characteristics07;
+
+  @UI.lineItem: [{ position: 240, label: 'Charc 08' }]
+  Characteristics08;
+
+  @UI.lineItem: [{ position: 250, label: 'Charc 09' }]
+  Characteristics09;
+
+  @UI.lineItem: [{ position: 260, label: 'Charc 10' }]
+  Characteristics10;
+
+  @UI: {
+    lineItem:       [{ position: 270, label: 'From Date' }],
+    // V0.7.13c — Đưa FromDate/ToDate vào identification → ObjectPage GET
+    // include vào $select → context.getObject().FromDate có giá trị
+    // (fallback nếu URL path parsing fail).
+    identification: [{ position: 270, label: 'From Date' }]
+  }
+  FromDate;
+
+  @UI: {
+    lineItem:       [{ position: 280, label: 'To Date' }],
+    identification: [{ position: 280, label: 'To Date' }]
+  }
+  ToDate;
+}

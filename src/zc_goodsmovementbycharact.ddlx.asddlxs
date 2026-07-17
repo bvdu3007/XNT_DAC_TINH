@@ -1,0 +1,69 @@
+@Metadata.layer: #CORE
+@UI: {
+  headerInfo: {
+    typeName:       'Movement',
+    typeNamePlural: 'Movements'
+  },
+  presentationVariant: [{
+    qualifier: 'Default',
+    sortOrder: [
+      { by: 'PostingDate',          direction: #DESC },
+      { by: 'MaterialDocument',     direction: #DESC },
+      { by: 'MaterialDocumentItem', direction: #ASC  }
+    ]
+  }]
+}
+
+annotate entity ZC_GoodsMovementByCharact with
+{
+  @UI.lineItem: [{ position: 10,  label: 'Mat.Doc',     importance: #HIGH }]
+  MaterialDocument;
+
+  @UI.lineItem: [{ position: 20,  label: 'Item',        importance: #HIGH }]
+  MaterialDocumentItem;
+
+  @UI.lineItem: [{ position: 30,  label: 'Year' }]
+  MaterialDocumentYear;
+
+  @UI.lineItem: [{ position: 40,  label: 'Posting Date', importance: #HIGH }]
+  PostingDate;
+
+  @UI.lineItem: [{ position: 50,  label: 'Doc Date',     importance: #MEDIUM }]
+  DocumentDate;
+
+  @UI.lineItem: [{ position: 60,  label: 'Mvt Type',     importance: #HIGH }]
+  GoodsMovementType;
+
+  @UI.lineItem: [{ position: 70,  label: 'D/C',          importance: #MEDIUM }]
+  DebitCreditCode;
+
+  @UI.lineItem: [{ position: 80,  label: 'Cancelled',    importance: #LOW }]
+  GoodsMovementIsCancelled;
+
+  @UI.lineItem: [{ position: 90,  label: 'Receipt Qty',  importance: #HIGH }]
+  SignedReceiptQuantity;
+
+  @UI.lineItem: [{ position: 100, label: 'Issue Qty',    importance: #HIGH }]
+  SignedIssueQuantity;
+
+  @UI.lineItem: [{ position: 110, label: 'Base Unit',    importance: #MEDIUM }]
+  MaterialBaseUnit;
+
+  @UI.lineItem: [{ position: 120, label: 'StorLoc',      importance: #MEDIUM }]
+  StorageLocation;
+
+  @UI.lineItem: [{ position: 130, label: 'Batch',        importance: #MEDIUM }]
+  Batch;
+
+  @UI.lineItem: [{ position: 140, label: 'Supplier',     importance: #LOW }]
+  Supplier;
+
+  @UI.lineItem: [{ position: 150, label: 'Customer',     importance: #LOW }]
+  Customer;
+
+  @UI.lineItem: [{ position: 160, label: 'PO',           importance: #LOW }]
+  PurchaseOrder;
+
+  @UI.lineItem: [{ position: 170, label: 'PO Item',      importance: #LOW }]
+  PurchaseOrderItem;
+}

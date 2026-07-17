@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GM Charact Display Config"
+  },
+  "ui5AppDetails": {
+    "appId": "zgmcharcfg"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_EB0CA460E1482C2F3CDA95307D942D0E150FC79E_TM",
+    "semanticObject": "zgmchar_cfg",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_EB0CA460E1482C2F3CDA95307D942D0E150FC79E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GM Charact Display Config"
+      }
+    }
+  ]
+}

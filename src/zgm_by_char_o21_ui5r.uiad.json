@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Báo cáo Nhập-Xuất-Tồn theo thuộc tính"
+  },
+  "ui5AppDetails": {
+    "appId": "zgmbycharo21"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_36F4E48FBA8EE833057AFEBBF9EF1DF7117F8933_TM",
+    "semanticObject": "zgm_by_char_o21",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_36F4E48FBA8EE833057AFEBBF9EF1DF7117F8933_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Báo cáo Nhập-Xuất-Tồn theo thuộc tính"
+      }
+    }
+  ]
+}

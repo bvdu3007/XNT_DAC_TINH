@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_GMMVT_TYPE_CFG'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_GMMVT_TYPE_CFG'
+  }
+}
+define service ZUI_GMMVT_TYPE_CFG_O4 provider contracts odata_v4_ui {
+  expose ZC_GMMVT_TYPE_CFG;
+}

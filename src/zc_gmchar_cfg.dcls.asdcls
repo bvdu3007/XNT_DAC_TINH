@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_GMCHAR_CFG'
+@MappingRole: true
+define role ZC_GMCHAR_CFG {
+  grant select on ZC_GMCHAR_CFG
+  where INHERITING CONDITIONS FROM ENTITY ZR_GMCHAR_CFG REPLACING { ROOT WITH _BaseEntity };
+}

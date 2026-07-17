@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GM Non-Valuated Mvt Types"
+  },
+  "ui5AppDetails": {
+    "appId": "zgmmvttypecfg"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D2863011CCB06E885D3691C7756872CD336AC962_TM",
+    "semanticObject": "zgmmvt_type_cfg",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D2863011CCB06E885D3691C7756872CD336AC962_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GM Non-Valuated Mvt Types"
+      }
+    }
+  ]
+}

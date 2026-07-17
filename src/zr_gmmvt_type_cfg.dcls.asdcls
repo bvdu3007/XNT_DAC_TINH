@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_GMMVT_TYPE_CFG'
+@MappingRole: true
+define role ZR_GMMVT_TYPE_CFG {
+  grant select on ZR_GMMVT_TYPE_CFG
+  where TRUE;
+}

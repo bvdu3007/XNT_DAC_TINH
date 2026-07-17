@@ -1,0 +1,48 @@
+managed implementation in class ZBP_R_GMMVT_TYPE_CFG unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GMMVT_TYPE_CFG alias ZrGmmvtTypeCfg
+persistent table ZGM_MVT_TYPE_CFG
+extensible
+draft table ZGMMVT_TPE_CFG_D
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   GoodsMovementType;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt;
+
+  field ( readonly : update )
+   GoodsMovementType;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZGM_MVT_TYPE_CFG corresponding extensible
+  {
+    GoodsMovementType = GOODS_MOVEMENT_TYPE;
+    Description = DESCRIPTION;
+    IsNonValuated = IS_NON_VALUATED;
+    IsActive = IS_ACTIVE;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+  }
+
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_GMCHAR_CFG'
+@MappingRole: true
+define role ZR_GMCHAR_CFG {
+  grant select on ZR_GMCHAR_CFG
+  where TRUE;
+}

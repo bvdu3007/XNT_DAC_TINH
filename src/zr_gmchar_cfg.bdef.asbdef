@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_GMCHAR_CFG unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GMCHAR_CFG alias ZrGmcharCfg
+persistent table ZGM_CHAR_CFG
+extensible
+draft table ZGMCHAR_CFG_D
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   ConfigVariant,
+   ColumnPosition;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt;
+
+  field ( readonly : update )
+   ConfigVariant,
+   ColumnPosition;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZGM_CHAR_CFG corresponding extensible
+  {
+    ConfigVariant = CONFIG_VARIANT;
+    ColumnPosition = COLUMN_POSITION;
+    ClassType = CLASS_TYPE;
+    Characteristic = CHARACTERISTIC;
+    ColumnLabel = COLUMN_LABEL;
+    IsActive = IS_ACTIVE;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+  }
+
+}

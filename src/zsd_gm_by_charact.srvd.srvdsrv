@@ -1,0 +1,6 @@
+@EndUserText.label: 'GM by Charact Service'
+define service ZSD_GM_BY_CHARACT {
+  expose ZC_GM_BY_CHARACT_REPORT;
+  expose ZC_GMCHAR_CFG             as GMCharCfg;
+  expose ZC_GoodsMovementByCharact;
+}

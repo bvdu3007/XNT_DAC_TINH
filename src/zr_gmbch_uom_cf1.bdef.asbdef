@@ -1,0 +1,47 @@
+managed implementation in class ZBP_R_GMBCH_UOM_CF1 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_GMBCH_UOM_CF1 alias ZrGmbchUomCf1
+persistent table ZGM_BCH_UOM_CF1
+extensible
+draft table ZGMBCH_UOM_CF1_D
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Characteristic;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt;
+
+  field ( readonly : update )
+   Characteristic;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZGM_BCH_UOM_CF1 corresponding extensible
+  {
+    Characteristic = CHARACTERISTIC;
+    IsActive = IS_ACTIVE;
+    Description = DESCRIPTION;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+  }
+
+}

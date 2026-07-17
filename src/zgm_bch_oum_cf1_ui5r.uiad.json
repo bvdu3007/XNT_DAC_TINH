@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GM Batch UoM Char Config"
+  },
+  "ui5AppDetails": {
+    "appId": "zgmbchoumcf1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_1942F67FD96AAE0AA59216C8BC07228CA407264F_TM",
+    "semanticObject": "zgm_bch_oum_cf1",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_1942F67FD96AAE0AA59216C8BC07228CA407264F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GM Batch UoM Char Config"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_GMBCH_UOM_CFG'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_GMBCH_UOM_CFG'
+  }
+}
+define service ZUI_GMBCH_UOM_CFG_O4 provider contracts odata_v4_ui {
+  expose ZC_GMBCH_UOM_CFG;
+}

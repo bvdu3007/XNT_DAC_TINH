@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_GMBCH_UOM_CF1'
+@MappingRole: true
+define role ZC_GMBCH_UOM_CF1 {
+  grant select on ZC_GMBCH_UOM_CF1
+  where INHERITING CONDITIONS FROM ENTITY ZR_GMBCH_UOM_CF1 REPLACING { ROOT WITH _BaseEntity };
+}
