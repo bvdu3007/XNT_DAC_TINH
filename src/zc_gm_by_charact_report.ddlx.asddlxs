@@ -153,18 +153,285 @@ annotate entity ZC_GM_BY_CHARACT_REPORT with
   @UI.lineItem: [{ position: 260, label: 'Charc 10' }]
   Characteristics10;
 
+  @UI.lineItem: [{ position: 270, label: 'Charc 11' }]
+  Characteristics11;
+
+  @UI.lineItem: [{ position: 280, label: 'Charc 12' }]
+  Characteristics12;
+
+  @UI.lineItem: [{ position: 290, label: 'Charc 13' }]
+  Characteristics13;
+
+  @UI.lineItem: [{ position: 300, label: 'Charc 14' }]
+  Characteristics14;
+
+  @UI.lineItem: [{ position: 310, label: 'Charc 15' }]
+  Characteristics15;
+
+  @UI.lineItem: [{ position: 320, label: 'Charc 16' }]
+  Characteristics16;
+
+  @UI.lineItem: [{ position: 330, label: 'Charc 17' }]
+  Characteristics17;
+
+  @UI.lineItem: [{ position: 340, label: 'Charc 18' }]
+  Characteristics18;
+
+  @UI.lineItem: [{ position: 350, label: 'Charc 19' }]
+  Characteristics19;
+
+  @UI.lineItem: [{ position: 360, label: 'Charc 20' }]
+  Characteristics20;
+
+  @UI.lineItem: [{ position: 370, label: 'Charc 21' }]
+  Characteristics21;
+
+  @UI.lineItem: [{ position: 380, label: 'Charc 22' }]
+  Characteristics22;
+
+  @UI.lineItem: [{ position: 390, label: 'Charc 23' }]
+  Characteristics23;
+
+  @UI.lineItem: [{ position: 400, label: 'Charc 24' }]
+  Characteristics24;
+
+  @UI.lineItem: [{ position: 410, label: 'Charc 25' }]
+  Characteristics25;
+
+  @UI.lineItem: [{ position: 420, label: 'Charc 26' }]
+  Characteristics26;
+
+  @UI.lineItem: [{ position: 430, label: 'Charc 27' }]
+  Characteristics27;
+
+  @UI.lineItem: [{ position: 440, label: 'Charc 28' }]
+  Characteristics28;
+
+  @UI.lineItem: [{ position: 450, label: 'Charc 29' }]
+  Characteristics29;
+
+  @UI.lineItem: [{ position: 460, label: 'Charc 30' }]
+  Characteristics30;
+
+  @UI.lineItem: [{ position: 470, label: 'Charc 31' }]
+  Characteristics31;
+
+  @UI.lineItem: [{ position: 480, label: 'Charc 32' }]
+  Characteristics32;
+
+  @UI.lineItem: [{ position: 490, label: 'Charc 33' }]
+  Characteristics33;
+
+  @UI.lineItem: [{ position: 500, label: 'Charc 34' }]
+  Characteristics34;
+
+  @UI.lineItem: [{ position: 510, label: 'Charc 35' }]
+  Characteristics35;
+
+  @UI.lineItem: [{ position: 520, label: 'Charc 36' }]
+  Characteristics36;
+
+  @UI.lineItem: [{ position: 530, label: 'Charc 37' }]
+  Characteristics37;
+
+  @UI.lineItem: [{ position: 540, label: 'Charc 38' }]
+  Characteristics38;
+
+  @UI.lineItem: [{ position: 550, label: 'Charc 39' }]
+  Characteristics39;
+
+  @UI.lineItem: [{ position: 560, label: 'Charc 40' }]
+  Characteristics40;
+
+  @UI.lineItem: [{ position: 570, label: 'Charc 41' }]
+  Characteristics41;
+
+  @UI.lineItem: [{ position: 580, label: 'Charc 42' }]
+  Characteristics42;
+
+  @UI.lineItem: [{ position: 590, label: 'Charc 43' }]
+  Characteristics43;
+
+  @UI.lineItem: [{ position: 600, label: 'Charc 44' }]
+  Characteristics44;
+
+  @UI.lineItem: [{ position: 610, label: 'Charc 45' }]
+  Characteristics45;
+
+  @UI.lineItem: [{ position: 620, label: 'Charc 46' }]
+  Characteristics46;
+
+  @UI.lineItem: [{ position: 630, label: 'Charc 47' }]
+  Characteristics47;
+
+  @UI.lineItem: [{ position: 640, label: 'Charc 48' }]
+  Characteristics48;
+
+  @UI.lineItem: [{ position: 650, label: 'Charc 49' }]
+  Characteristics49;
+
+  @UI.lineItem: [{ position: 660, label: 'Charc 50' }]
+  Characteristics50;
+
+  @UI.lineItem: [{ position: 670, label: 'Charc 51' }]
+  Characteristics51;
+
+  @UI.lineItem: [{ position: 680, label: 'Charc 52' }]
+  Characteristics52;
+
+  @UI.lineItem: [{ position: 690, label: 'Charc 53' }]
+  Characteristics53;
+
+  @UI.lineItem: [{ position: 700, label: 'Charc 54' }]
+  Characteristics54;
+
+  @UI.lineItem: [{ position: 710, label: 'Charc 55' }]
+  Characteristics55;
+
+  @UI.lineItem: [{ position: 720, label: 'Charc 56' }]
+  Characteristics56;
+
+  @UI.lineItem: [{ position: 730, label: 'Charc 57' }]
+  Characteristics57;
+
+  @UI.lineItem: [{ position: 740, label: 'Charc 58' }]
+  Characteristics58;
+
+  @UI.lineItem: [{ position: 750, label: 'Charc 59' }]
+  Characteristics59;
+
+  @UI.lineItem: [{ position: 760, label: 'Charc 60' }]
+  Characteristics60;
+
+  @UI.lineItem: [{ position: 770, label: 'Charc 61' }]
+  Characteristics61;
+
+  @UI.lineItem: [{ position: 780, label: 'Charc 62' }]
+  Characteristics62;
+
+  @UI.lineItem: [{ position: 790, label: 'Charc 63' }]
+  Characteristics63;
+
+  @UI.lineItem: [{ position: 800, label: 'Charc 64' }]
+  Characteristics64;
+
+  @UI.lineItem: [{ position: 810, label: 'Charc 65' }]
+  Characteristics65;
+
+  @UI.lineItem: [{ position: 820, label: 'Charc 66' }]
+  Characteristics66;
+
+  @UI.lineItem: [{ position: 830, label: 'Charc 67' }]
+  Characteristics67;
+
+  @UI.lineItem: [{ position: 840, label: 'Charc 68' }]
+  Characteristics68;
+
+  @UI.lineItem: [{ position: 850, label: 'Charc 69' }]
+  Characteristics69;
+
+  @UI.lineItem: [{ position: 860, label: 'Charc 70' }]
+  Characteristics70;
+
+  @UI.lineItem: [{ position: 870, label: 'Charc 71' }]
+  Characteristics71;
+
+  @UI.lineItem: [{ position: 880, label: 'Charc 72' }]
+  Characteristics72;
+
+  @UI.lineItem: [{ position: 890, label: 'Charc 73' }]
+  Characteristics73;
+
+  @UI.lineItem: [{ position: 900, label: 'Charc 74' }]
+  Characteristics74;
+
+  @UI.lineItem: [{ position: 910, label: 'Charc 75' }]
+  Characteristics75;
+
+  @UI.lineItem: [{ position: 920, label: 'Charc 76' }]
+  Characteristics76;
+
+  @UI.lineItem: [{ position: 930, label: 'Charc 77' }]
+  Characteristics77;
+
+  @UI.lineItem: [{ position: 940, label: 'Charc 78' }]
+  Characteristics78;
+
+  @UI.lineItem: [{ position: 950, label: 'Charc 79' }]
+  Characteristics79;
+
+  @UI.lineItem: [{ position: 960, label: 'Charc 80' }]
+  Characteristics80;
+
+  @UI.lineItem: [{ position: 970, label: 'Charc 81' }]
+  Characteristics81;
+
+  @UI.lineItem: [{ position: 980, label: 'Charc 82' }]
+  Characteristics82;
+
+  @UI.lineItem: [{ position: 990, label: 'Charc 83' }]
+  Characteristics83;
+
+  @UI.lineItem: [{ position: 1000, label: 'Charc 84' }]
+  Characteristics84;
+
+  @UI.lineItem: [{ position: 1010, label: 'Charc 85' }]
+  Characteristics85;
+
+  @UI.lineItem: [{ position: 1020, label: 'Charc 86' }]
+  Characteristics86;
+
+  @UI.lineItem: [{ position: 1030, label: 'Charc 87' }]
+  Characteristics87;
+
+  @UI.lineItem: [{ position: 1040, label: 'Charc 88' }]
+  Characteristics88;
+
+  @UI.lineItem: [{ position: 1050, label: 'Charc 89' }]
+  Characteristics89;
+
+  @UI.lineItem: [{ position: 1060, label: 'Charc 90' }]
+  Characteristics90;
+
+  @UI.lineItem: [{ position: 1070, label: 'Charc 91' }]
+  Characteristics91;
+
+  @UI.lineItem: [{ position: 1080, label: 'Charc 92' }]
+  Characteristics92;
+
+  @UI.lineItem: [{ position: 1090, label: 'Charc 93' }]
+  Characteristics93;
+
+  @UI.lineItem: [{ position: 1100, label: 'Charc 94' }]
+  Characteristics94;
+
+  @UI.lineItem: [{ position: 1110, label: 'Charc 95' }]
+  Characteristics95;
+
+  @UI.lineItem: [{ position: 1120, label: 'Charc 96' }]
+  Characteristics96;
+
+  @UI.lineItem: [{ position: 1130, label: 'Charc 97' }]
+  Characteristics97;
+
+  @UI.lineItem: [{ position: 1140, label: 'Charc 98' }]
+  Characteristics98;
+
+  @UI.lineItem: [{ position: 1150, label: 'Charc 99' }]
+  Characteristics99;
+
   @UI: {
-    lineItem:       [{ position: 270, label: 'From Date' }],
+    lineItem:       [{ position: 1160, label: 'From Date' }],
     // V0.7.13c — Đưa FromDate/ToDate vào identification → ObjectPage GET
     // include vào $select → context.getObject().FromDate có giá trị
     // (fallback nếu URL path parsing fail).
-    identification: [{ position: 270, label: 'From Date' }]
+    identification: [{ position: 1160, label: 'From Date' }]
   }
   FromDate;
 
   @UI: {
-    lineItem:       [{ position: 280, label: 'To Date' }],
-    identification: [{ position: 280, label: 'To Date' }]
+    lineItem:       [{ position: 1170, label: 'To Date' }],
+    identification: [{ position: 1170, label: 'To Date' }]
   }
   ToDate;
 }

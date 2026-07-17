@@ -764,11 +764,105 @@ CLASS ZCL_GM_BY_CHARACT_REPORT IMPLEMENTATION.
         ( `companycode` )         ( `plant` )
         ( `storagelocation` )     ( `batch` )
         ( `baseunit` )            ( `alternativeunit` )
-        ( `characteristics01` )   ( `characteristics02` )
-        ( `characteristics03` )   ( `characteristics04` )
-        ( `characteristics05` )   ( `characteristics06` )
-        ( `characteristics07` )   ( `characteristics08` )
-        ( `characteristics09` )   ( `characteristics10` )
+        ( `characteristics01` )
+        ( `characteristics02` )
+        ( `characteristics03` )
+        ( `characteristics04` )
+        ( `characteristics05` )
+        ( `characteristics06` )
+        ( `characteristics07` )
+        ( `characteristics08` )
+        ( `characteristics09` )
+        ( `characteristics10` )
+        ( `characteristics11` )
+        ( `characteristics12` )
+        ( `characteristics13` )
+        ( `characteristics14` )
+        ( `characteristics15` )
+        ( `characteristics16` )
+        ( `characteristics17` )
+        ( `characteristics18` )
+        ( `characteristics19` )
+        ( `characteristics20` )
+        ( `characteristics21` )
+        ( `characteristics22` )
+        ( `characteristics23` )
+        ( `characteristics24` )
+        ( `characteristics25` )
+        ( `characteristics26` )
+        ( `characteristics27` )
+        ( `characteristics28` )
+        ( `characteristics29` )
+        ( `characteristics30` )
+        ( `characteristics31` )
+        ( `characteristics32` )
+        ( `characteristics33` )
+        ( `characteristics34` )
+        ( `characteristics35` )
+        ( `characteristics36` )
+        ( `characteristics37` )
+        ( `characteristics38` )
+        ( `characteristics39` )
+        ( `characteristics40` )
+        ( `characteristics41` )
+        ( `characteristics42` )
+        ( `characteristics43` )
+        ( `characteristics44` )
+        ( `characteristics45` )
+        ( `characteristics46` )
+        ( `characteristics47` )
+        ( `characteristics48` )
+        ( `characteristics49` )
+        ( `characteristics50` )
+        ( `characteristics51` )
+        ( `characteristics52` )
+        ( `characteristics53` )
+        ( `characteristics54` )
+        ( `characteristics55` )
+        ( `characteristics56` )
+        ( `characteristics57` )
+        ( `characteristics58` )
+        ( `characteristics59` )
+        ( `characteristics60` )
+        ( `characteristics61` )
+        ( `characteristics62` )
+        ( `characteristics63` )
+        ( `characteristics64` )
+        ( `characteristics65` )
+        ( `characteristics66` )
+        ( `characteristics67` )
+        ( `characteristics68` )
+        ( `characteristics69` )
+        ( `characteristics70` )
+        ( `characteristics71` )
+        ( `characteristics72` )
+        ( `characteristics73` )
+        ( `characteristics74` )
+        ( `characteristics75` )
+        ( `characteristics76` )
+        ( `characteristics77` )
+        ( `characteristics78` )
+        ( `characteristics79` )
+        ( `characteristics80` )
+        ( `characteristics81` )
+        ( `characteristics82` )
+        ( `characteristics83` )
+        ( `characteristics84` )
+        ( `characteristics85` )
+        ( `characteristics86` )
+        ( `characteristics87` )
+        ( `characteristics88` )
+        ( `characteristics89` )
+        ( `characteristics90` )
+        ( `characteristics91` )
+        ( `characteristics92` )
+        ( `characteristics93` )
+        ( `characteristics94` )
+        ( `characteristics95` )
+        ( `characteristics96` )
+        ( `characteristics97` )
+        ( `characteristics98` )
+        ( `characteristics99` )
       ).
     ENDIF.
 
@@ -813,6 +907,95 @@ CLASS ZCL_GM_BY_CHARACT_REPORT IMPLEMENTATION.
       ( lc = `characteristics08`   sn = `characteristics08` )
       ( lc = `characteristics09`   sn = `characteristics09` )
       ( lc = `characteristics10`   sn = `characteristics10` )
+      ( lc = `characteristics11`   sn = `characteristics11` )
+      ( lc = `characteristics12`   sn = `characteristics12` )
+      ( lc = `characteristics13`   sn = `characteristics13` )
+      ( lc = `characteristics14`   sn = `characteristics14` )
+      ( lc = `characteristics15`   sn = `characteristics15` )
+      ( lc = `characteristics16`   sn = `characteristics16` )
+      ( lc = `characteristics17`   sn = `characteristics17` )
+      ( lc = `characteristics18`   sn = `characteristics18` )
+      ( lc = `characteristics19`   sn = `characteristics19` )
+      ( lc = `characteristics20`   sn = `characteristics20` )
+      ( lc = `characteristics21`   sn = `characteristics21` )
+      ( lc = `characteristics22`   sn = `characteristics22` )
+      ( lc = `characteristics23`   sn = `characteristics23` )
+      ( lc = `characteristics24`   sn = `characteristics24` )
+      ( lc = `characteristics25`   sn = `characteristics25` )
+      ( lc = `characteristics26`   sn = `characteristics26` )
+      ( lc = `characteristics27`   sn = `characteristics27` )
+      ( lc = `characteristics28`   sn = `characteristics28` )
+      ( lc = `characteristics29`   sn = `characteristics29` )
+      ( lc = `characteristics30`   sn = `characteristics30` )
+      ( lc = `characteristics31`   sn = `characteristics31` )
+      ( lc = `characteristics32`   sn = `characteristics32` )
+      ( lc = `characteristics33`   sn = `characteristics33` )
+      ( lc = `characteristics34`   sn = `characteristics34` )
+      ( lc = `characteristics35`   sn = `characteristics35` )
+      ( lc = `characteristics36`   sn = `characteristics36` )
+      ( lc = `characteristics37`   sn = `characteristics37` )
+      ( lc = `characteristics38`   sn = `characteristics38` )
+      ( lc = `characteristics39`   sn = `characteristics39` )
+      ( lc = `characteristics40`   sn = `characteristics40` )
+      ( lc = `characteristics41`   sn = `characteristics41` )
+      ( lc = `characteristics42`   sn = `characteristics42` )
+      ( lc = `characteristics43`   sn = `characteristics43` )
+      ( lc = `characteristics44`   sn = `characteristics44` )
+      ( lc = `characteristics45`   sn = `characteristics45` )
+      ( lc = `characteristics46`   sn = `characteristics46` )
+      ( lc = `characteristics47`   sn = `characteristics47` )
+      ( lc = `characteristics48`   sn = `characteristics48` )
+      ( lc = `characteristics49`   sn = `characteristics49` )
+      ( lc = `characteristics50`   sn = `characteristics50` )
+      ( lc = `characteristics51`   sn = `characteristics51` )
+      ( lc = `characteristics52`   sn = `characteristics52` )
+      ( lc = `characteristics53`   sn = `characteristics53` )
+      ( lc = `characteristics54`   sn = `characteristics54` )
+      ( lc = `characteristics55`   sn = `characteristics55` )
+      ( lc = `characteristics56`   sn = `characteristics56` )
+      ( lc = `characteristics57`   sn = `characteristics57` )
+      ( lc = `characteristics58`   sn = `characteristics58` )
+      ( lc = `characteristics59`   sn = `characteristics59` )
+      ( lc = `characteristics60`   sn = `characteristics60` )
+      ( lc = `characteristics61`   sn = `characteristics61` )
+      ( lc = `characteristics62`   sn = `characteristics62` )
+      ( lc = `characteristics63`   sn = `characteristics63` )
+      ( lc = `characteristics64`   sn = `characteristics64` )
+      ( lc = `characteristics65`   sn = `characteristics65` )
+      ( lc = `characteristics66`   sn = `characteristics66` )
+      ( lc = `characteristics67`   sn = `characteristics67` )
+      ( lc = `characteristics68`   sn = `characteristics68` )
+      ( lc = `characteristics69`   sn = `characteristics69` )
+      ( lc = `characteristics70`   sn = `characteristics70` )
+      ( lc = `characteristics71`   sn = `characteristics71` )
+      ( lc = `characteristics72`   sn = `characteristics72` )
+      ( lc = `characteristics73`   sn = `characteristics73` )
+      ( lc = `characteristics74`   sn = `characteristics74` )
+      ( lc = `characteristics75`   sn = `characteristics75` )
+      ( lc = `characteristics76`   sn = `characteristics76` )
+      ( lc = `characteristics77`   sn = `characteristics77` )
+      ( lc = `characteristics78`   sn = `characteristics78` )
+      ( lc = `characteristics79`   sn = `characteristics79` )
+      ( lc = `characteristics80`   sn = `characteristics80` )
+      ( lc = `characteristics81`   sn = `characteristics81` )
+      ( lc = `characteristics82`   sn = `characteristics82` )
+      ( lc = `characteristics83`   sn = `characteristics83` )
+      ( lc = `characteristics84`   sn = `characteristics84` )
+      ( lc = `characteristics85`   sn = `characteristics85` )
+      ( lc = `characteristics86`   sn = `characteristics86` )
+      ( lc = `characteristics87`   sn = `characteristics87` )
+      ( lc = `characteristics88`   sn = `characteristics88` )
+      ( lc = `characteristics89`   sn = `characteristics89` )
+      ( lc = `characteristics90`   sn = `characteristics90` )
+      ( lc = `characteristics91`   sn = `characteristics91` )
+      ( lc = `characteristics92`   sn = `characteristics92` )
+      ( lc = `characteristics93`   sn = `characteristics93` )
+      ( lc = `characteristics94`   sn = `characteristics94` )
+      ( lc = `characteristics95`   sn = `characteristics95` )
+      ( lc = `characteristics96`   sn = `characteristics96` )
+      ( lc = `characteristics97`   sn = `characteristics97` )
+      ( lc = `characteristics98`   sn = `characteristics98` )
+      ( lc = `characteristics99`   sn = `characteristics99` )
     ).
 
     " ---- Process rows: clear non-visible dims, COLLECT to aggregate ----
@@ -1166,18 +1349,13 @@ CLASS ZCL_GM_BY_CHARACT_REPORT IMPLEMENTATION.
                          iv_class_type = <cfg>-class_type
                          iv_charc_name = <cfg>-characteristic
                          iv_key_date   = is_par-to_date ).
-        CASE <cfg>-column_position.
-          WHEN 1.  ls_row-characteristics01 = lv_val.
-          WHEN 2.  ls_row-characteristics02 = lv_val.
-          WHEN 3.  ls_row-characteristics03 = lv_val.
-          WHEN 4.  ls_row-characteristics04 = lv_val.
-          WHEN 5.  ls_row-characteristics05 = lv_val.
-          WHEN 6.  ls_row-characteristics06 = lv_val.
-          WHEN 7.  ls_row-characteristics07 = lv_val.
-          WHEN 8.  ls_row-characteristics08 = lv_val.
-          WHEN 9.  ls_row-characteristics09 = lv_val.
-          WHEN 10. ls_row-characteristics10 = lv_val.
-        ENDCASE.
+        " Dynamic pivot: component CHARACTERISTICS + 2-digit column_position
+        " (N(2)); supports up to 99 columns.
+        ASSIGN COMPONENT |CHARACTERISTICS{ <cfg>-column_position WIDTH = 2 PAD = '0' }|
+               OF STRUCTURE ls_row TO FIELD-SYMBOL(<fs_ch1>).
+        IF sy-subrc = 0.
+          <fs_ch1> = lv_val.
+        ENDIF.
       ENDLOOP.
 
       APPEND ls_row TO rt_rows.
@@ -1242,18 +1420,11 @@ CLASS ZCL_GM_BY_CHARACT_REPORT IMPLEMENTATION.
                             iv_class_type = <cfg>-class_type
                             iv_charc_name = <cfg>-characteristic
                             iv_key_date   = is_par-to_date ).
-          CASE <cfg>-column_position.
-            WHEN 1.  ls_extra-characteristics01 = lv_val2.
-            WHEN 2.  ls_extra-characteristics02 = lv_val2.
-            WHEN 3.  ls_extra-characteristics03 = lv_val2.
-            WHEN 4.  ls_extra-characteristics04 = lv_val2.
-            WHEN 5.  ls_extra-characteristics05 = lv_val2.
-            WHEN 6.  ls_extra-characteristics06 = lv_val2.
-            WHEN 7.  ls_extra-characteristics07 = lv_val2.
-            WHEN 8.  ls_extra-characteristics08 = lv_val2.
-            WHEN 9.  ls_extra-characteristics09 = lv_val2.
-            WHEN 10. ls_extra-characteristics10 = lv_val2.
-          ENDCASE.
+          ASSIGN COMPONENT |CHARACTERISTICS{ <cfg>-column_position WIDTH = 2 PAD = '0' }|
+                 OF STRUCTURE ls_extra TO FIELD-SYMBOL(<fs_ch2>).
+          IF sy-subrc = 0.
+            <fs_ch2> = lv_val2.
+          ENDIF.
         ENDLOOP.
 
         APPEND ls_extra TO rt_rows.
@@ -1308,6 +1479,95 @@ CLASS ZCL_GM_BY_CHARACT_REPORT IMPLEMENTATION.
         characteristics08      = <r>-characteristics08
         characteristics09      = <r>-characteristics09
         characteristics10      = <r>-characteristics10
+        characteristics11      = <r>-characteristics11
+        characteristics12      = <r>-characteristics12
+        characteristics13      = <r>-characteristics13
+        characteristics14      = <r>-characteristics14
+        characteristics15      = <r>-characteristics15
+        characteristics16      = <r>-characteristics16
+        characteristics17      = <r>-characteristics17
+        characteristics18      = <r>-characteristics18
+        characteristics19      = <r>-characteristics19
+        characteristics20      = <r>-characteristics20
+        characteristics21      = <r>-characteristics21
+        characteristics22      = <r>-characteristics22
+        characteristics23      = <r>-characteristics23
+        characteristics24      = <r>-characteristics24
+        characteristics25      = <r>-characteristics25
+        characteristics26      = <r>-characteristics26
+        characteristics27      = <r>-characteristics27
+        characteristics28      = <r>-characteristics28
+        characteristics29      = <r>-characteristics29
+        characteristics30      = <r>-characteristics30
+        characteristics31      = <r>-characteristics31
+        characteristics32      = <r>-characteristics32
+        characteristics33      = <r>-characteristics33
+        characteristics34      = <r>-characteristics34
+        characteristics35      = <r>-characteristics35
+        characteristics36      = <r>-characteristics36
+        characteristics37      = <r>-characteristics37
+        characteristics38      = <r>-characteristics38
+        characteristics39      = <r>-characteristics39
+        characteristics40      = <r>-characteristics40
+        characteristics41      = <r>-characteristics41
+        characteristics42      = <r>-characteristics42
+        characteristics43      = <r>-characteristics43
+        characteristics44      = <r>-characteristics44
+        characteristics45      = <r>-characteristics45
+        characteristics46      = <r>-characteristics46
+        characteristics47      = <r>-characteristics47
+        characteristics48      = <r>-characteristics48
+        characteristics49      = <r>-characteristics49
+        characteristics50      = <r>-characteristics50
+        characteristics51      = <r>-characteristics51
+        characteristics52      = <r>-characteristics52
+        characteristics53      = <r>-characteristics53
+        characteristics54      = <r>-characteristics54
+        characteristics55      = <r>-characteristics55
+        characteristics56      = <r>-characteristics56
+        characteristics57      = <r>-characteristics57
+        characteristics58      = <r>-characteristics58
+        characteristics59      = <r>-characteristics59
+        characteristics60      = <r>-characteristics60
+        characteristics61      = <r>-characteristics61
+        characteristics62      = <r>-characteristics62
+        characteristics63      = <r>-characteristics63
+        characteristics64      = <r>-characteristics64
+        characteristics65      = <r>-characteristics65
+        characteristics66      = <r>-characteristics66
+        characteristics67      = <r>-characteristics67
+        characteristics68      = <r>-characteristics68
+        characteristics69      = <r>-characteristics69
+        characteristics70      = <r>-characteristics70
+        characteristics71      = <r>-characteristics71
+        characteristics72      = <r>-characteristics72
+        characteristics73      = <r>-characteristics73
+        characteristics74      = <r>-characteristics74
+        characteristics75      = <r>-characteristics75
+        characteristics76      = <r>-characteristics76
+        characteristics77      = <r>-characteristics77
+        characteristics78      = <r>-characteristics78
+        characteristics79      = <r>-characteristics79
+        characteristics80      = <r>-characteristics80
+        characteristics81      = <r>-characteristics81
+        characteristics82      = <r>-characteristics82
+        characteristics83      = <r>-characteristics83
+        characteristics84      = <r>-characteristics84
+        characteristics85      = <r>-characteristics85
+        characteristics86      = <r>-characteristics86
+        characteristics87      = <r>-characteristics87
+        characteristics88      = <r>-characteristics88
+        characteristics89      = <r>-characteristics89
+        characteristics90      = <r>-characteristics90
+        characteristics91      = <r>-characteristics91
+        characteristics92      = <r>-characteristics92
+        characteristics93      = <r>-characteristics93
+        characteristics94      = <r>-characteristics94
+        characteristics95      = <r>-characteristics95
+        characteristics96      = <r>-characteristics96
+        characteristics97      = <r>-characteristics97
+        characteristics98      = <r>-characteristics98
+        characteristics99      = <r>-characteristics99
         fromdate               = <r>-from_date
         todate                 = <r>-to_date ) ).
   ENDMETHOD.
